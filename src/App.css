@@ -1,0 +1,417 @@
+/* ── Layout ── */
+
+.page-narrow {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: var(--sp-8) var(--sp-6);
+}
+
+.auth-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--sp-12) var(--sp-4) var(--sp-8);
+  background-color: var(--color-bg);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-8);
+  box-shadow: var(--shadow-md);
+}
+
+.auth-card h1 {
+  text-align: center;
+  margin-bottom: var(--sp-6);
+}
+
+/* ── Navigation ── */
+
+.nav-back {
+  margin-bottom: var(--sp-5);
+}
+
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-6);
+}
+
+/* ── Cards ── */
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--sp-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  flex: 1;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+}
+
+/* ── Buttons ── */
+
+.btn {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--color-bg);
+}
+
+.btn-primary {
+  background-color: var(--color-brand);
+  color: #ffffff;
+  border-color: var(--color-brand);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-brand-hover);
+  border-color: var(--color-brand-hover);
+}
+
+.btn-secondary {
+  background-color: var(--color-surface);
+  color: var(--color-brand);
+  border-color: var(--color-brand);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--color-brand-light);
+}
+
+.btn-danger {
+  background-color: var(--color-surface);
+  color: var(--color-danger-text);
+  border-color: var(--color-danger-border);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: var(--color-danger-bg);
+}
+
+.btn-sm {
+  padding: var(--sp-1) var(--sp-3);
+  font-size: 0.8125rem;
+}
+
+/* ── Forms ── */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--sp-4);
+}
+
+.form-actions {
+  margin-top: var(--sp-5);
+}
+
+.form-actions .btn-primary {
+  width: 100%;
+  padding: var(--sp-3) var(--sp-4);
+}
+
+.form-footer {
+  text-align: center;
+  margin-top: var(--sp-5);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* ── Toolbar ── */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-5);
+}
+
+.toolbar .form-group {
+  margin-bottom: 0;
+  flex: 1;
+  min-width: 180px;
+}
+
+/* ── Alerts and status messages ── */
+
+.alert {
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  margin-bottom: var(--sp-4);
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+  border: 1px solid var(--color-danger-border);
+}
+
+.status-msg {
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  margin-bottom: var(--sp-4);
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+  border: 1px solid var(--color-success-border);
+}
+
+.loading-text {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  padding: var(--sp-4) 0;
+}
+
+.empty-text {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  padding: var(--sp-4) 0;
+}
+
+/* ── Data display ── */
+
+.balance {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.meta {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+/* ── Inline edit ── */
+
+.inline-edit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding-top: var(--sp-3);
+}
+
+.inline-edit-actions {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+/* ── Badges ── */
+
+.badge {
+  display: inline-block;
+  padding: 2px var(--sp-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.badge-active {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+  border: 1px solid var(--color-success-border);
+}
+
+.badge-disabled {
+  background-color: var(--color-bg);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+/* ── Page header ── */
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-6);
+  padding-bottom: var(--sp-6);
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.page-header h1 {
+  margin-bottom: var(--sp-1);
+}
+
+.page-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding-top: var(--sp-1);
+  flex-shrink: 0;
+}
+
+/* ── Card as a navigable link ── */
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.card-link:hover {
+  border-color: var(--color-brand);
+  box-shadow: var(--shadow-md);
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Horizontal card body layout ── */
+
+.card-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+/* ── Section spacing ── */
+
+.section-gap {
+  margin-top: var(--sp-6);
+}
+
+/* ── Transaction action forms ── */
+
+.action-sections {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  margin: var(--sp-6) 0;
+}
+
+/* ── Transaction history ── */
+
+.tx-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.tx-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.tx-type {
+  font-weight: 500;
+  flex: 1;
+  min-width: 0;
+}
+
+.tx-date {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.tx-amount {
+  font-weight: 600;
+  white-space: nowrap;
+  min-width: 100px;
+  text-align: right;
+}
+
+.tx-amount-credit {
+  color: var(--color-success-text);
+}
+
+.tx-amount-debit {
+  color: var(--color-danger-text);
+}
+
+/* ── Anchor elements styled as buttons ── */
+
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-2) var(--sp-4);
+  font-weight: 500;
+  font-family: inherit;
+  line-height: 1.5;
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+a.btn:hover {
+  text-decoration: none;
+}
+
+a.btn.btn-sm {
+  padding: var(--sp-1) var(--sp-3);
+  font-size: 0.8125rem;
+}
+
+/* ── Admin badge variants ── */
+
+.badge-admin {
+  background-color: var(--color-brand-light);
+  color: var(--color-brand);
+  border: 1px solid rgba(26, 86, 219, 0.3);
+}
+
+.badge-group {
+  display: flex;
+  gap: var(--sp-1);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* ── Per-field inline validation error ── */
+
+.field-error {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--color-danger-text);
+  margin-top: var(--sp-1);
+}
