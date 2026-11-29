@@ -1,9 +1,12 @@
 import type { RequestOptions } from './types';
 
 export class ApiError extends Error {
-  constructor(public readonly status: number, message: string) {
+  public readonly status: number;
+
+  constructor(status: number, message: string) {
     super(message);
     this.name = 'ApiError';
+    this.status = status;
   }
 }
 
@@ -23,7 +26,8 @@ async function request<T>(
     headers['Authorization'] = `Bearer ${options.token}`;
   }
 
-  const response = await fetch(url, {
+    const apiBaseUrl = import.meta.env.VITE_API_BASE_URL ?? '';
+  const response = await fetch(`${apiBaseUrl}${url}`, {
     method,
     headers,
     body: body !== undefined ? JSON.stringify(body) : undefined,
