@@ -5,6 +5,7 @@ import { ApiError } from '../api/client';
 import { useApi } from '../api/useApi';
 import { useAuth } from '../auth/AuthContext';
 import type { Account } from '../types/account';
+import UpgradeToAdminModal from '../components/UpgradeToAdminModal';
 
 const cadFormatter = new Intl.NumberFormat('en-CA', {
   style: 'currency',
@@ -18,6 +19,8 @@ export default function DashboardPage() {
   const [accounts, setAccounts] = useState<Account[]>([]);
   const [isLoadingAccounts, setIsLoadingAccounts] = useState(true);
   const [accountsError, setAccountsError] = useState<string | null>(null);
+
+  const [showUpgradeModal, setShowUpgradeModal] = useState(false);
 
   const [refreshCount, setRefreshCount] = useState(0);
   const [isCreating, setIsCreating] = useState(false);
@@ -140,6 +143,15 @@ export default function DashboardPage() {
               Admin Dashboard
             </Link>
           )}
+          {user.role === 'CUSTOMER' && (
+            <button
+              type="button"
+              onClick={() => setShowUpgradeModal(true)}
+              className="btn btn-secondary btn-sm"
+            >
+              Upgrade to Admin
+            </button>
+          )}
           <button type="button" onClick={logout} className="btn btn-sm">
             Sign out
           </button>
@@ -223,6 +235,10 @@ export default function DashboardPage() {
           </form>
         </div>
       </section>
+
+      {showUpgradeModal && (
+        <UpgradeToAdminModal onClose={() => setShowUpgradeModal(false)} />
+      )}
     </main>
   );
 }
